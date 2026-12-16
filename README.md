@@ -1,3 +1,32 @@
+﻿<p align="center">
+  <img src="assets/banner.svg" alt="Hands-On AI Security" width="100%">
+</p>
+
+<p align="center">
+  <a href="https://www.neuralchemy.in/"><b>neuralchemy.in</b></a> ·
+  <a href="YouTubecode/">Code from the videos</a> ·
+  <a href="#license">License</a>
+</p>
+
+## ▶ The course, video by video
+
+New videos are added here as they are published.
+
+<table>
+<tr>
+  <td width="270"><a href="https://youtu.be/8tCA2EIBgnk"><img src="assets/thumbs/ch01.jpg" width="260" alt="Chapter 1"></a></td>
+  <td><b>1. The words</b><br>Models, tokens, embeddings, agents, tools, RAG, injection: the vocabulary every later video uses.<br><a href="https://youtu.be/8tCA2EIBgnk">▶ Watch</a></td>
+</tr>
+<tr>
+  <td width="270"><a href="https://youtu.be/XnSnRUVAWzs"><img src="assets/thumbs/ch02.jpg" width="260" alt="Chapter 2"></a></td>
+  <td><b>2. What is AI security?</b><br>Why a probabilistic system can't be secured like a deterministic one, and the two channels an attacker uses.<br><a href="https://youtu.be/XnSnRUVAWzs">▶ Watch</a></td>
+</tr>
+<tr>
+  <td width="270"><a href="https://youtu.be/ck0qzQ8gGzc"><img src="assets/thumbs/ch03.jpg" width="260" alt="Chapter 3"></a></td>
+  <td><b>3. The two maps</b><br>OWASP Web Top 10 and LLM Top 10, and where they meet.<br><a href="https://youtu.be/ck0qzQ8gGzc">▶ Watch</a></td>
+</tr>
+</table>
+
 # Hands-On AI Security
 
 **A builder's book, not a hunter's book.** You build an attacker, a defender,
@@ -10,6 +39,22 @@ reading about someone else's.
 [![Status: in progress](https://img.shields.io/badge/status-in%20progress-orange.svg)](#status)
 
 --
+## ▶ Watch
+
+The book is also a free video course on YouTube, one chapter per video.
+
+| Part One: Foundation | Video | Figures |
+|---|---|---|
+| 1. The words: models, tokens, embeddings, agents, tools, RAG, injection | [Watch](VIDEO_LINK_CH1) | [01-1](figures/01-1-three-fields-colliding.pdf) · [01-2](figures/01-2-anatomy-of-an-agent.png) |
+| 2. What is AI security? | coming soon | [02-1](figures/02-1-deterministic-vs-probabilistic.png) · [02-2](figures/02-2-the-two-channels.pdf) |
+| 3. The two maps (OWASP Web + LLM Top 10) | coming soon | [03-1](figures/03-1-the-two-maps.pdf) · [03-2](figures/03-2-the-three-seams.png) |
+| 4. The seven-class taxonomy | coming soon | [04-1](figures/04-1-the-seven-classes.pdf) |
+| 5. Real incidents | coming soon | [05-1](figures/05-1-the-quiet-leak.pdf) · [05-2](figures/05-2-echoleak-chain.pdf) |
+| 6. The machinery underneath (HTTP, APIs, SQL) | coming soon | [06-1](figures/06-1-request-and-response.pdf) · [06-2](figures/06-2-the-missing-question-mark.png) |
+
+Part One has no code to run; it's the vocabulary and the mental model. The code starts in
+Part Two (`code/part-02/`).
+
 ## What this is
 Most security writing is a *hunter's* book: here's a bug class, here's where
 it hides, go find it in the wild. This isn't that. There's no scope question
@@ -126,3 +171,4 @@ https://github.com/m4vic/Hands-On-Ai-Security
 
 Issues and discussion welcome on this repo. For anything else: reach out via
 [github.com/m4vic](https://github.com/m4vic).
+

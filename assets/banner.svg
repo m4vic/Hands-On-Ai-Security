@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Hands-On AI Security">
+  <rect width="1280" height="360" fill="#16171a"/>
+  <rect x="0" y="0" width="10" height="360" fill="#ff6a1a"/>
+  <g font-family="Bahnschrift, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="86" font-size="22" fill="#ff6a1a" letter-spacing="4">FREE VIDEO COURSE  ·  OPEN SOURCE</text>
+    <text x="64" y="170" font-size="76" font-weight="700" fill="#ffffff">Hands-On AI Security</text>
+    <text x="64" y="220" font-size="30" fill="#c9cacf">Build the attacker. Build the defender. Break your own agent.</text>
+    <g font-size="20" fill="#ffffff">
+      <rect x="64"  y="262" rx="18" width="176" height="36" fill="none" stroke="#ff6a1a" stroke-width="2"/><text x="84"  y="286">Prompt injection</text>
+      <rect x="252" y="262" rx="18" width="150" height="36" fill="none" stroke="#ff6a1a" stroke-width="2"/><text x="272" y="286">AI agents</text>
+      <rect x="414" y="262" rx="18" width="190" height="36" fill="none" stroke="#ff6a1a" stroke-width="2"/><text x="434" y="286">Tools &amp; MCP</text>
+      <rect x="616" y="262" rx="18" width="150" height="36" fill="none" stroke="#ff6a1a" stroke-width="2"/><text x="636" y="286">RAG</text>
+      <rect x="778" y="262" rx="18" width="190" height="36" fill="none" stroke="#ff6a1a" stroke-width="2"/><text x="798" y="286">Judges &amp; evals</text>
+      <rect x="980" y="262" rx="18" width="170" height="36" fill="none" stroke="#ff6a1a" stroke-width="2"/><text x="1000" y="286">Guardrails</text>
+    </g>
+    <text x="64" y="334" font-size="18" fill="#8d8f98">Python  ·  local models  ·  every number comes from code that was run</text>
+  </g>
+</svg>
