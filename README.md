@@ -80,14 +80,64 @@ they're safe is who the next generation of software will depend on.
 - Where I was wrong, the video says so. One chapter is about a one-line bug in my own code that made a model look far worse than it was.
 - In the book, a "hardening" system prompt, tested for real, stopped **zero of six** attacks.
 
-## What you'll learn
+## What we're covering
 
-| | Covers |
-|---|---|
-| **Foundation** | The vocabulary, why AI security is a different problem from classic security, the OWASP maps, the attack classes, real incidents |
-| **Prompt injection** | Build a target, an attacker, a shield and a judge. Measure what a defense blocks and what it breaks. Catch a model upgrade that quietly undoes your fixes |
-| **Agentic attacks** | Give the target real tools. Tool abuse, MCP, multi-agent handoffs, a harness that checks the tool-call trace instead of trusting the text |
-| **AI-driven cybersecurity** | An original benchmark of vulnerable agents, from both sides: how to break it, and how to fix it |
+**35 chapters, one video each.** Part One is the foundation. Part Two is the hands-on build. Videos are added as they come out.
+
+**Part One: Foundation**
+
+| Ch | Video | |
+|---|---|---|
+| 1 | The words | [▶ Watch](https://youtu.be/8tCA2EIBgnk) |
+| 2 | What is AI security? | [▶ Watch](https://youtu.be/XnSnRUVAWzs) |
+| 3 | The two maps | [▶ Watch](https://youtu.be/ck0qzQ8gGzc) |
+| 4 | The seven classes | coming soon |
+| 5 | Real incidents | coming soon |
+| 6 | The machinery underneath | coming soon |
+
+**Part Two, Act I: Text attacks**
+
+| Ch | Video | |
+|---|---|---|
+| 7 | The attack survey | coming soon |
+| 8 | Target and attacker | coming soon |
+| 9 | Measure, then defend | coming soon |
+| 10 | Where it breaks | coming soon |
+| 11 | Naming attacks | coming soon |
+| 12 | The judge problem | coming soon |
+| 13 | The regression realization | coming soon |
+
+**Part Two, Act II: Agentic attacks**
+
+| Ch | Video | |
+|---|---|---|
+| 14 | Anatomy of an agent | coming soon |
+| 15 | The agentic attack surface | coming soon |
+| 16 | Build the graph | coming soon |
+| 17 | The trace and the harness | coming soon |
+| 18 | Poisoning what it reads | coming soon |
+| 19 | Tools behind MCP | coming soon |
+| 20 | Least privilege and the approval gate | coming soon |
+| 21 | Measure the whole thing | coming soon |
+
+**Part Two, Act III: Production**
+
+| Ch | Video | |
+|---|---|---|
+| 22 | The real app | coming soon |
+| 23 | Multi-agent | coming soon |
+| 24 | Agents that run code | coming soon |
+| 25 | Harness and verifier | coming soon |
+| 26 | Grow the attacker | coming soon |
+| 27 | Datasets | coming soon |
+| 28 | Train a detector | coming soon |
+| 29 | Layered shield | coming soon |
+| 30 | Real-world guardrails | coming soon |
+| 31 | Eval vs security testing | coming soon |
+| 32 | Eval tooling in production | coming soon |
+| 33 | Agent vs agent | coming soon |
+| 34 | Capstone benchmark | coming soon |
+| 35 | You are an AI engineer | coming soon |
 
 **Who it's for:** developers who build with AI and want to know where it breaks.
 Part One assumes nothing. From Part Two on you should be comfortable with Python and basic ML.
@@ -132,7 +182,7 @@ to keep it is yours.
 
 This project is split deliberately.
 
-**Open — Part One (Foundation) and Part Two (Prompt Injection):**
+**Open — Chapters 1-35 (Part One and Part Two), as each one is published:**
 
 - Code and the attack corpus — [Apache-2.0](LICENSE)
 - Book text and figures — [CC BY-SA 4.0](LICENSE-BOOK)
@@ -141,9 +191,9 @@ Use it, adapt it, translate it, build on it — commercially or not. Two
 conditions: credit **Sanskar Jajoo**, and if you distribute something built
 on the book material, keep it under the same license.
 
-**Reserved — Part Three (Agentic Attacks) and Part Four (AI-Driven
-Cybersecurity):** © Sanskar Jajoo, all rights reserved. These are the deeper
-agentic-AI and security materials, and no license is granted for them.
+**Not covered:** chapters that aren't published yet, and anything outside
+Chapters 1-35 (paid course material, later courses), are © Sanskar Jajoo, all
+rights reserved, unless they say otherwise.
 
 Full detail, including what a license can and cannot require, is in
 [LICENSING.md](LICENSING.md).

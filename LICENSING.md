@@ -1,7 +1,7 @@
 # Licensing
 
-This project is deliberately split. Parts One and Two are open. Parts Three
-and Four are not, and are reserved as commercial material.
+This project is deliberately split. The 35-chapter course (Part One and
+Part Two) is open as each chapter is published. Anything outside it is not.
 
 Author: **Sanskar Jajoo**
 
@@ -11,8 +11,8 @@ Author: **Sanskar Jajoo**
 
 | Material | Licence |
 |---|---|
-| Part One (Foundation) and Part Two (Prompt Injection) — book text and figures | **CC BY-SA 4.0** |
-| Code for those parts (`code/part-02/`) | **Apache-2.0** |
+| Chapters 1-35 (Part One and Part Two), once published — book text and figures | **CC BY-SA 4.0** |
+| Code for those chapters (`code/part-02/`, `YouTubecode/`) | **Apache-2.0** |
 | The attack corpus (`attack_db/`) | **Apache-2.0** |
 
 ### CC BY-SA 4.0, in plain terms
@@ -41,10 +41,9 @@ patent grant, and it comes with no warranty.
 
 ## What is not open
 
-**Part Three (Agentic Attacks) and Part Four (AI-Driven Cybersecurity)** —
-text, code, figures and lab material — are **© Sanskar Jajoo, all rights
-reserved.** No licence is granted. They are the intended commercial
-product: the deeper agentic-AI and cybersecurity material.
+**Chapters not yet published**, and **any work outside Chapters 1-35** (for
+example paid course material or later courses) — text, code, figures and lab
+material — are **© Sanskar Jajoo, all rights reserved.** No licence is granted.
 
 This is the ordinary legal default, not a special restriction. It simply
 means permissions have not been granted yet.
@@ -56,10 +55,8 @@ version of a work is released under CC BY-SA or Apache-2.0, it remains
 usable under that licence permanently. You can relax terms later; you can
 never tighten them on something already out.
 
-So the reserved parts stay closed *until* a decision is made, rather than
-being opened and regretted. `sync-to-repo.sh` enforces this mechanically —
-it publishes only chapters 1-13 and aborts if anything numbered 14 or above
-reaches the public repository.
+So a chapter stays closed *until* it is published, rather than being opened
+and regretted. A chapter becomes open when its video and code go public.
 
 ---
 
