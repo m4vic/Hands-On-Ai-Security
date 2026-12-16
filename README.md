@@ -1,4 +1,4 @@
-﻿<p align="center">
+<p align="center">
   <img src="assets/banner.svg" alt="Hands-On AI Security" width="100%">
 </p>
 
@@ -29,77 +29,68 @@ New videos are added here as they are published.
 
 # Hands-On AI Security
 
-**A builder's book, not a hunter's book.** You build an attacker, a defender,
-and a target — three small systems that grow up together across the book —
-and you learn AI security by breaking and fixing your own machines, not by
-reading about someone else's.
-
 [![Code: Apache 2.0](https://img.shields.io/badge/code-Apache--2.0-blue.svg)](LICENSE)
 [![Book: CC BY-SA 4.0](https://img.shields.io/badge/book-CC%20BY--SA%204.0-lightgrey.svg)](LICENSE-BOOK)
-[![Status: in progress](https://img.shields.io/badge/status-in%20progress-orange.svg)](#status)
+[![Free video course](https://img.shields.io/badge/course-free%20on%20YouTube-red.svg)](https://www.neuralchemy.in/)
 
---
-## ▶ Watch
+## Hi, I'm Sanskar
 
-The book is also a free video course on YouTube, one chapter per video.
+I'm a developer and an AI engineer. I don't come from a security background.
+I come from building things, and when I build something, I want to know one
+thing: **does it hold up when someone attacks it?**
 
-| Part One: Foundation | Video | Figures |
-|---|---|---|
-| 1. The words: models, tokens, embeddings, agents, tools, RAG, injection | [Watch](VIDEO_LINK_CH1) | [01-1](figures/01-1-three-fields-colliding.pdf) · [01-2](figures/01-2-anatomy-of-an-agent.png) |
-| 2. What is AI security? | coming soon | [02-1](figures/02-1-deterministic-vs-probabilistic.png) · [02-2](figures/02-2-the-two-channels.pdf) |
-| 3. The two maps (OWASP Web + LLM Top 10) | coming soon | [03-1](figures/03-1-the-two-maps.pdf) · [03-2](figures/03-2-the-three-seams.png) |
-| 4. The seven-class taxonomy | coming soon | [04-1](figures/04-1-the-seven-classes.pdf) |
-| 5. Real incidents | coming soon | [05-1](figures/05-1-the-quiet-leak.pdf) · [05-2](figures/05-2-echoleak-chain.pdf) |
-| 6. The machinery underneath (HTTP, APIs, SQL) | coming soon | [06-1](figures/06-1-request-and-response.pdf) · [06-2](figures/06-2-the-missing-question-mark.png) |
+So I went looking for how to test that. How do you measure whether an AI system
+is robust? How do you know a defense works, and that it *still* works after you
+change the prompt, swap the model or add a tool?
 
-Part One has no code to run; it's the vocabulary and the mental model. The code starts in
-Part Two (`code/part-02/`).
+I couldn't find a real answer. There were scattered papers, vendor demos and
+"just add a guardrail" advice, but no hands-on way to learn it. So I built my
+own, in the order I needed it:
+
+1. **A defense.** A simple filter. It fell over almost immediately.
+2. **An attacker.** I collected every real attack I could find, because a defense is only as good as the attacks you test it against.
+3. **A better defense, and a target to test it on.** A small lab on my own PC, where the attacker, the defender and the target fought it out.
+4. **My own datasets and models**, because I searched for good AI-security data and found nothing I could trust. They're on [Hugging Face](https://huggingface.co/neuralchemy) now.
+5. **The real lesson.** Building a filter isn't the hard part. The hard part is *proving the filter still works next month.* Security isn't a product you ship. It's something you keep measuring.
+
+This course is that whole journey, rebuilt from scratch, on camera, for you.
 
 ## What this is
-Most security writing is a *hunter's* book: here's a bug class, here's where
-it hides, go find it in the wild. This isn't that. There's no scope question
-and no authorization question here — the target is always yours. You build
-the system, you build the thing that attacks it, and you build the thing that
-defends it, and you watch all three collide on a machine that's entirely
-yours.
 
-**Proof over assurance** runs through every part of it. A claim that a
-system is safe is worth nothing until something you built and ran
-demonstrates it — not a vendor's datasheet, not a model card, not "the
-prompt tells it not to." Every number in this book traces back to something
-actually built and actually run — including a "hardening" system prompt
-that, tested for real, stopped **zero** of six attacks.
+**The most hands-on AI security course I can make, and it's free.** One video per
+chapter, with all the code typed live and all of it in this repo.
 
-Not written for one role. Useful to a bug-bounty hunter extending into AI
-targets, someone learning AI who needs the security lens, a red/blue teamer
-who wants real backend and model internals instead of vendor talk.
+You don't just read about attacks. You become:
 
-## Status
+- **the attacker**, who writes the attacks, fires them and watches them land
+- **the developer**, who builds the target and the defenses
+- **the tester**, who measures, with numbers, what actually works
+- **the security engineer**, who makes sure it keeps working
+- **an agentic-AI professional**, ready for a world where software is agents that read, decide and act
 
-| Part | Covers | Status |
-|---|---|---|
-| **One — Foundation** | Vocabulary, the deterministic-vs-probabilistic reframe, the OWASP web + LLM maps, the 7-class threat taxonomy, real dated incidents, the HTTP/API/SQL machinery underneath it all | written |
-| **Two — Prompt Injection** | Direct *and* indirect injection, still text-only. Build a target, an attacker, a shield and a verifier; hit the judge problem; watch a model upgrade regress your posture | written |
-| **Three — Agentic Attacks** | The target grows real tools. Tool abuse, MCP, multi-agent handoffs, a real guardrail survey, and a harness that verifies from the tool-call trace rather than the text | planned |
-| **Four — AI-Driven Cybersecurity** | An original benchmark of vulnerable agent targets, taught from both sides: how to break it, how to fix it | planned |
+The world is moving from chatbots to agents. Whoever can build them *and* prove
+they're safe is who the next generation of software will depend on.
 
-Each part is complete on its own - you finish it having gained something,
-not holding an IOU for a later part.
+## Proof, not claims
 
-## Read it
+"Hands-On" has a rule: **if it wasn't run, it isn't in the course.**
 
-Part One is written and builds to PDF. The book text itself is not in this
-repository - this repo carries the code, the attack corpus and the figures
-so you can run everything the book builds.
+- Every number in the videos comes from code that was run on a laptop with local models, and you can reproduce it. No API keys, no cloud bill.
+- The attacks are aimed at a deliberately weak, safety-stripped model, so when an attack fails, *your* defense stopped it and not the model's own training.
+- Where I was wrong, the video says so. One chapter is about a one-line bug in my own code that made a model look far worse than it was.
+- In the book, a "hardening" system prompt, tested for real, stopped **zero of six** attacks.
 
-## Who this is for
+## What you'll learn
 
-**Part One assumes nothing** — a motivated beginner can start there. **From
-Part Two onward**, the book assumes comfort with Python and basic ML, and
-gets genuinely technical. Full frontier-model fine-tuning is acknowledged as
-a compute reality most readers won't have; the achievable, teachable
-technique — BERT-scale fine-tuning on a free notebook — is the one you'll
-actually do.
+| | Covers |
+|---|---|
+| **Foundation** | The vocabulary, why AI security is a different problem from classic security, the OWASP maps, the attack classes, real incidents |
+| **Prompt injection** | Build a target, an attacker, a shield and a judge. Measure what a defense blocks and what it breaks. Catch a model upgrade that quietly undoes your fixes |
+| **Agentic attacks** | Give the target real tools. Tool abuse, MCP, multi-agent handoffs, a harness that checks the tool-call trace instead of trusting the text |
+| **AI-driven cybersecurity** | An original benchmark of vulnerable agents, from both sides: how to break it, and how to fix it |
+
+**Who it's for:** developers who build with AI and want to know where it breaks.
+Part One assumes nothing. From Part Two on you should be comfortable with Python and basic ML.
 
 ## Running the code
 
@@ -115,7 +106,7 @@ ollama pull mannix/llama3.1-8b-abliterated:q5_K_M
 pip install -r requirements.txt
 ```
 
-Then, from `code/part-02/`:
+The code typed in each video is in [`YouTubecode/`](YouTubecode/). The book's reference code is in `code/part-02/`. From there:
 
 ```bash
 python target.py       # a support bot with a secret worth stealing
